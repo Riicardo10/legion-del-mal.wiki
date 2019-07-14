@@ -2,3 +2,5 @@
 
 ### Avengers
 
+### Instalación
+[Instalación](Instalación)
